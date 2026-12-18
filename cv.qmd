@@ -372,7 +372,7 @@ roland.knapp@ucsb.edu | \href{https://mountainlakesresearch.com}{mountainlakesre
 \vspace{3pt}
 \hrule
 
--   2026\. *Eradication of nonnative trout to restore mountain lake ecosystems: Examples from North America*. Keynote speaker. International Conference on the Conservation of High Alpine Lakes and Mires. Life Rescue Alpyr, Vielha, Spain. 
+-   2026\. \href{https://youtu.be/M9ZSr_y_2Ug?si=5y_A8ObIv1wN_QXx}{*Eradication of nonnative trout to restore mountain lake ecosystems: Examples from North America*}. Keynote speaker. International Conference on the Conservation of High Alpine Lakes and Mires. Life Rescue Alpyr, Vielha, Spain. 
 
 -   2024\. *Endangered amphibians in the Anthropocene: multiple stressors, host evolution, and a rare recovery*. Dept. of Ecology, Evolution, and Marine Biology, University of California, Santa Barbara. 
 
